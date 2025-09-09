@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotogram</title>
+    <link rel="stylesheet" href="./standard.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./assets/favicon/favicon.png" type="image/png" sizes="16x16">
+
+</head>
+
+<body onload="listMyImg()">
+    <!-- LOAD and SHOW ALL-Picture "onload" -->
+
+    <header>
+        <img class="logo" src="./assets/logo/Fotogram_logo.svg" alt="ICON">
+    </header>
+
+
+    <main>
+        <h1>Impressionen des Lebens</h1>
+
+        <figure>
+            <!-- show ALL-Picture here-->
+            <p id="show_imgs" class="show_imgs"></p>
+        </figure>
+
+        <figure class="get_position">
+            <!-- BUTTON for show BIG-Picture -->
+            <button aria-label="zeige große Bilder" id="button_big_img" class="button_open_dialog"
+                onclick="showBigImg(0)" tabindex="0">Slite-Foto-Show öffnen</button>
+        </figure>
+
+        <dialog id="big_img" onclick="protect_Popagation(event)">
+            <figure>
+                <h2>Slide-Foto-Show</h2>
+
+                <p id="dia_show">
+                    <!-- show BIG-Picture here -->
+                </p>
+
+                <nav>
+                    <!-- NAVIGATION-Buttons in shwo BIG-Picture -->
+                    <button aria-label="nächstes Bild" class="next_picture" onclick="next_picture(event)"
+                        alt="vorwärts">vorwärts</button>
+                    <button aria-label="vorheriges Bild" class="previous_picture" onclick="previous_picture(event)"
+                        alt="zurück">zurück</button>
+                    <button aria-label="Anzeige großes Bild schließen" class="close_button" onclick="closeDialog(event)"
+                        alt="schließen">schließen</button>
+                </nav>
+            </figure>
+        </dialog>
+
+    </main>
+
+    <footer>
+        <p class="copyright">(C) Jürgen Malinowski, 08.09.2025</p>
+    </footer>
+
+</body>
+
+<script src="./script.js"></script>
+
+</html>

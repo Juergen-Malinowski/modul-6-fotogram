@@ -1,0 +1,306 @@
+/* BASIC-Class */
+
+h1 {
+    font-size: 3em;
+    text-align: center;
+    background-color: rgba(100, 220, 30, 0.5);
+    border-bottom: 50px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 40px;
+}
+
+.logo {
+    width: 300px;
+    height: 80px;
+    margin-left: 20px;
+    background-color: rgba(100, 220, 30, 0.5);
+}
+
+
+/* show ALL picture */
+.show_imgs {
+    padding-top: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.img_size {
+    width: 200px;
+    height: 200px;
+    margin: 5px;
+    object-fit: cover;
+}
+
+.img_size:hover {
+    opacity: 0.6;
+    cursor: pointer;
+}
+
+
+/* show BIG-Picture */
+.get_position {
+    display: flex;
+}
+
+.big_img_size {
+    height: 800px;
+    width: 759px;
+    object-fit: cover;
+    object-fit: contain;
+}
+
+.renderBigImg {
+    text-align: center;
+    font-size: 25px;
+    color: white;
+    background-color: green;
+}
+
+
+/* DIALOG open, close and action */
+dialog {
+    border: 10px solid lightgreen;
+    background-color: lightgreen;
+    border-radius: 15px;
+    /* dialog get position center */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+dialog::backdrop {
+    /* background from DIALOG get black */
+    background-color: black;
+    margin: 0;
+}
+
+.button_open_dialog {
+    font-size: 30px;
+    color: solid black;
+    background-color: yellow;
+    border-radius: 10px;
+    position: fixed;
+    right: 5%;
+    top: 5%;
+}
+
+.button_open_dialog:hover {
+    cursor: pointer;
+    color: rgb(218, 118, 36);
+}
+
+.close_button {
+    font-size: 20px;
+    background-color: yellow;
+    border-radius: 10px;
+    position: fixed;
+    left: 43%;
+    top: 12%;
+    margin: 5px;
+}
+
+.close_button:hover {
+    cursor: pointer;
+    color: rgb(218, 118, 36);
+}
+
+.next_picture {
+    font-size: 20px;
+    background-color: yellow;
+    border-radius: 10px;
+    position: fixed;
+    right: 2%;
+    top: 12%;
+    margin: 5px;
+}
+
+.next_picture:hover {
+    cursor: pointer;
+    color: rgb(218, 118, 36);
+}
+
+.previous_picture {
+    font-size: 20px;
+    background-color: yellow;
+    border-radius: 10px;
+    position: fixed;
+    left: 2%;
+    top: 12%;
+    margin: 5px;
+}
+
+.previous_picture:hover {
+    cursor: pointer;
+    color: rgb(218, 118, 36);
+}
+
+.copyright {
+    font-size: 20px;
+    padding-left: 90px;
+}
+
+
+/* ADJUSTMENT BigImg 900 PX */
+@media (max-width: 900px) {
+    .big_img_size {
+        height: 400px;
+        width: 380px;
+    }
+
+    .close_button {
+        font-size: 16px;
+        left: 37%;
+        top: 15%;
+    }
+
+    .next_picture {
+        font-size: 16px;
+        right: 15%;
+        top: 15%;
+    }
+
+    .previous_picture {
+        font-size: 16px;
+        left: 15%;
+        top: 15%;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .renderBigImg {
+        font-size: 16px;
+    }
+
+}
+
+
+/* ADJUSTMENT MOBILE 767 PX */
+@media (max-width: 767px) {
+
+    .button_open_dialog {
+        font-size: 22px;
+        right: 35%;
+        top: 14%;
+    }
+
+    .logo {
+        width: 220px;
+        height: 60px;
+    }
+
+    .close_button {
+        font-size: 16px;
+        left: 37%;
+        top: 14%;
+    }
+
+    .next_picture {
+        font-size: 16px;
+        right: 15%;
+        top: 14%;
+    }
+
+    .previous_picture {
+        font-size: 16px;
+        left: 15%;
+        top: 14%;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .renderBigImg {
+        font-size: 16px;
+    }
+
+
+    /* ADJUSTMENT Position Slide-Button AT 537 PX */
+    @media (max-width: 537px) {
+        .button_open_dialog {
+            font-size: 15px;
+            right: 22%;
+            top: 20%;
+        }
+    }
+
+
+    /* ADJUSTMENT MOBILE AT 480 PX */
+    @media (max-width: 480px) {
+
+        .img_size {
+            height: 100px;
+            width: 100px;
+        }
+
+
+        .big_img_size {
+            height: 230px;
+            width: 190px;
+        }
+
+        .close_button {
+            font-size: 10px;
+            left: 33%;
+            top: 17%;
+        }
+
+        .next_picture {
+            font-size: 10px;
+            right: 6%;
+            top: 17%;
+        }
+
+        .previous_picture {
+            font-size: 10px;
+            left: 5%;
+            top: 17%;
+        }
+
+        h2 {
+            font-size: 20px;
+        }
+
+        .renderBigImg {
+            font-size: 8px;
+        }
+
+        .copyright {
+            font-size: 20px;
+        }
+    }
+}
+
+
+/* ADJUSTMENT MINI-MOBILE AT 420 PX */
+@media(max-width: 420px) {
+
+    .button_open_dialog {
+        font-size: 15px;
+        right: 22%;
+        top: 20%;
+    }
+
+    .logo {
+        width: 150px;
+        height: 40px;
+    }
+
+    .big_img_size {
+        height: 230px;
+        width: 190px;
+    }
+
+    .copyright {
+        font-size: 16px;
+    }
+}
